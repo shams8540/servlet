@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app
+    version="4.0"
+    xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+    xmlns:javaee="http://xmlns.jcp.org/xml/ns/javaee"
+    xmlns:xml="http://www.w3.org/XML/1998/namespace"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd">
+  <display-name>Archetype Created Web Application</display-name>
+  <servlet>
+       <servlet-class>com.tcs.servlet_practice_project.controller.InsertUserController</servlet-class>
+       <servlet-name>bablu</servlet-name>
+  </servlet>
+  
+  <servlet-mapping>
+           <servlet-name>bablu</servlet-name>
+           <url-pattern>/userform</url-pattern>
+  </servlet-mapping>
+  
+  <!-- =========== deploy for login form and controller================ -->
+  <servlet>
+       <servlet-class>com.tcs.servlet_practice_project.controller.UserLoginController</servlet-class>
+       <servlet-name>shams</servlet-name>
+  </servlet>
+  
+  <servlet-mapping>
+           <servlet-name>shams</servlet-name>
+           <url-pattern>/login</url-pattern>
+  </servlet-mapping>
+</web-app>

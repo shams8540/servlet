@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="4.0"
+	xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+	xmlns:javaee="http://xmlns.jcp.org/xml/ns/javaee"
+	xmlns:xml="http://www.w3.org/XML/1998/namespace"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd">
+	<display-name>Archetype Created Web Application</display-name>
+
+	<welcome-file-list>
+		<welcome-file>student-register.jsp</welcome-file>
+	</welcome-file-list>
+
+	<!-- this is a configuration for insertstudentcontroller -->
+	<servlet>
+		<servlet-class>com.jspider.servlet_simple_crud_opeation_project.controller.InsertStudentController</servlet-class>
+		<servlet-name>register</servlet-name>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>register</servlet-name>
+		<url-pattern>/studentRegister</url-pattern>
+	</servlet-mapping>
+	
+	<!-- this is a configuration loginstudentcontroller -->
+	<servlet>
+		<servlet-class>com.jspider.servlet_simple_crud_opeation_project.controller.LoginStudentController</servlet-class>
+		<servlet-name>login</servlet-name>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>login</servlet-name>
+		<url-pattern>/studentLogin</url-pattern>
+	</servlet-mapping>
+	
+	<!-- this is a configuration deletestudentcontroller -->
+	<servlet>
+		<servlet-class>com.jspider.servlet_simple_crud_opeation_project.controller.DeleteStudentController</servlet-class>
+		<servlet-name>delete</servlet-name>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>delete</servlet-name>
+		<url-pattern>/deleteStudent</url-pattern>
+	</servlet-mapping>
+
+</web-app>

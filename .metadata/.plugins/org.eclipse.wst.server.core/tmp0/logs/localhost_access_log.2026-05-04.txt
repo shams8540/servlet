@@ -1,0 +1,15 @@
+127.0.0.1 - - [04/May/2026:16:13:18 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [04/May/2026:16:13:19 +0530] "GET /servlet_practice_project/ HTTP/1.1" 404 781
+0:0:0:0:0:0:0:1 - - [04/May/2026:16:13:19 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+127.0.0.1 - - [04/May/2026:16:18:20 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [04/May/2026:16:18:26 +0530] "GET /servlet_practice_project/register.jsp HTTP/1.1" 200 1006
+0:0:0:0:0:0:0:1 - - [04/May/2026:16:18:56 +0530] "GET /servlet_practice_project/userform?userId=-1&userName=bablu&userEmail=bablu%40gmail.com&userPassword=bablu&userDob=2026-05-20&gender=male HTTP/1.1" 500 2112
+127.0.0.1 - - [04/May/2026:16:21:52 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [04/May/2026:16:21:53 +0530] "GET /servlet_practice_project/register.jsp HTTP/1.1" 200 1006
+0:0:0:0:0:0:0:1 - - [04/May/2026:16:22:16 +0530] "GET /servlet_practice_project/userform?userId=5&userName=bablu&userEmail=bablu%40gmail.com&userPassword=&userDob=2026-05-20&gender=male HTTP/1.1" 500 1490
+127.0.0.1 - - [04/May/2026:16:24:51 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [04/May/2026:16:24:52 +0530] "GET /servlet_practice_project/register.jsp HTTP/1.1" 200 1006
+0:0:0:0:0:0:0:1 - - [04/May/2026:16:25:19 +0530] "GET /servlet_practice_project/userform?userId=5&userName=bablu&userEmail=bablu%40gmail.com&userPassword=bablu&userDob=2026-05-13&gender=male HTTP/1.1" 500 1325
+127.0.0.1 - - [04/May/2026:16:29:58 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [04/May/2026:16:29:59 +0530] "GET /servlet_practice_project/register.jsp HTTP/1.1" 200 1006
+0:0:0:0:0:0:0:1 - - [04/May/2026:16:30:20 +0530] "GET /servlet_practice_project/userform?userId=5&userName=bablu&userEmail=bablu%40gmail.com&userPassword=bablu&userDob=2026-05-13&gender=male HTTP/1.1" 500 1325

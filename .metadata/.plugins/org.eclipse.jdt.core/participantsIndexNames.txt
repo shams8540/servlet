@@ -1,0 +1,11 @@
+INDEX VERSION 1.134
+D:\qsp_servalet\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3687587418.index
+\servlet-simple-crud-operation\src\main\java
+D:\qsp_servalet\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2721073768.index
+\servlet_practice_project\src\main\java
+D:\qsp_servalet\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2680437514.index
+\servlet-simple-crud-opeation-project\src\main\java
+D:\qsp_servalet\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2202324659.index
+\servlet_http_session\src\main\java
+D:\qsp_servalet\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\551656159.index
+\servlet-basic-crud-operation\src\main\java
